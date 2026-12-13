@@ -1,0 +1,10 @@
+.env
+cookies*.txt
+*.session
+*.session-journal
+venv/
+.venv/
+__pycache__/
+*.pyc
+.vscode/
+.idea/
